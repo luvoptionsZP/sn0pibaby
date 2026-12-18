@@ -16,17 +16,3 @@
                dur="15s"
                repeatCount="indefinite"/>
     </text>
-
-    <text x="900" y="42"
-          font-size="23"
-          font-family="Arial"
-          font-weight="bold"
-          fill="#F5C9DC">
-     ꒰ঌ𝐌𝐨𝐦𝐞𝐧𝐭𝐬 𝐨𝐟 𝐀𝐥𝐰𝐚𝐲𝐬𝐧𝐞𝐬𝐬໒꒱
-      <animate attributeName="x"
-               from="900" to="0"
-               dur="15s"
-               repeatCount="indefinite"/>
-    </text>
-  </g>
-</svg>
