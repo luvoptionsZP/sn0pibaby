@@ -1,16 +1,32 @@
-## Hi there 👋
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900" height="65"
+     viewBox="0 0 900 65">
 
-<!--
-**sn0pibaby/sn0pibaby** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <rect width="900" height="65" fill="#A7C7E7"/>
 
-Here are some ideas to get you started:
+  <g>
+    <text y="42"
+          font-size="23"
+          font-family="Arial"
+          font-weight="bold"
+          fill="#A7C7E7">
+      ꒰ঌ𝐌𝐨𝐦𝐞𝐧𝐭𝐬 𝐨𝐟 𝐀𝐥𝐰𝐚𝐲𝐬𝐧𝐞𝐬𝐬໒꒱
+      <animate attributeName="x"
+               from="0" to="-900"
+               dur="15s"
+               repeatCount="indefinite"/>
+    </text>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+    <text x="900" y="42"
+          font-size="23"
+          font-family="Arial"
+          font-weight="bold"
+          fill="#F5C9DC">
+     ꒰ঌ𝐌𝐨𝐦𝐞𝐧𝐭𝐬 𝐨𝐟 𝐀𝐥𝐰𝐚𝐲𝐬𝐧𝐞𝐬𝐬໒꒱
+      <animate attributeName="x"
+               from="900" to="0"
+               dur="15s"
+               repeatCount="indefinite"/>
+    </text>
+  </g>
+</svg>
