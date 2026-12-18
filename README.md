@@ -1,6 +1,25 @@
+<p align="center"> 
+  
 <p align="center">
   <img src="https://raw.githubusercontent.com/sn0pibaby/sn0pibaby/main/animated-text.svg">
 </p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/sn0pibaby/sn0pibaby/main/soojun.jpg" width="500">
 </p>
+<p align="center">
+  <img src="./sbin.jpg" width="30" />
+⋆°࿔ ───────୨ৎ─────── 𝜗𝜚°⋆
+  <img src="./yeonj.jpg" width="30" />
+</p>
+<p align="center">
+
+<p align="center">
+⢾⠉⠳⢤⣄⠙⠳⢦⣄⠀⠀⠀⢀⣠⡴⠞⠋⣠⡴⠞⠉⡇
+<p align="center">
+⢸⡷⠦⠄⢠⡶⠒⢦⠈⢳⡀⢠⡟⠁⡴⠲⢦⡀⠠⠴⢾⡁
+<p align="center">
+⠈⠷⣤⣤⡼⣆⡘⠋⢀⡼⠁⠘⣧⡀⠛⢂⣼⢧⣤⣤⠾⠁
+<p align="center">
+______________________________
+<p align="center">
+ִׄ˚ •  ࣪˖ ⭑ ⠀>⩊< ₊ ⭒ *ೃ༄
