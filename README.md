@@ -1,5 +1,6 @@
-<p align="center"> 
-  
+<p align="center">
+  <img src="./txt.gif" alt="Tomorrow" width="300">
+</p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/sn0pibaby/sn0pibaby/main/animated-text.svg">
 </p>
